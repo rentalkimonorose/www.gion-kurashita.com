@@ -1,0 +1,8 @@
+{
+  "host": "s58.coreserver.jp",
+  "username": "seeds.kurashita",
+  "password": "YOUR_FTP_PASSWORD_HERE",
+  "port": 21,
+  "remote_path": "/public_html/www.gion-kurashita.com",
+  "use_tls": false
+}

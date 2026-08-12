@@ -1,0 +1,360 @@
+@charset "shift_jis";
+
+/* information
+-----------------------------------------------
+	Site Name: 祇園 京料理 くらした
+	URL: http://www.gion-kurashita.com/shared/layout.css;
+	Date：2010-11;
+	Author: Yuko Yamamura;
+	Comment: 基本スタイル用;
+	Copyright: (C) gion-kurashita.com All Rights Reserved.;
+*/
+
+
+
+
+
+/*-----------------------------------------------
+top
+-----------------------------------------------*/
+
+body#top div#banner  {
+	clear: both;
+	margin-bottom: 20px;
+	width: 457px;
+	float: left;
+}
+
+
+
+body#top div#banner div#banner_01 p.top_banner {
+	width: 139px;
+	height: 250px;
+	float: left;
+	margin-right: 10px;
+	margin-bottom: 10px;
+}
+body#top div#banner div#banner_02 p.top_banner {
+	clear: both;
+	margin-bottom: 10px;
+}
+body#top div#banner div#banner_02 {
+		clear: both;
+}
+
+body#top div#readarea h2 {
+	color: #CCCCCC;
+}
+
+body#top div#readarea {
+	width:280px;
+	float: left;
+	margin-bottom: 30px;
+	}
+body#top p.kurashita {
+	width: 280px;
+	float: left;
+	border-bottom: #999966 1px dotted;
+	margin-bottom: 10px;
+}
+/* news */
+#newsarea {
+	overflow: auto;
+	width: 280px;
+	height: 200px;
+}
+#feed,
+#feed02 {
+	width: 280px;
+}
+#feed ul,
+#feed02 ul {
+}
+#feed li,
+#feed02 li {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	margin-bottom: 5px;
+}
+#feed span {
+	color: #CCC;
+	display: inline-block;
+	font-size: 10px;
+	width: 90px;
+}
+#top #mainarea {
+	padding-bottom: 50px;
+}
+
+/*-----------------------------------------------
+menu
+-----------------------------------------------*/
+
+div.menu {
+	width: 730px;
+	clear: both;
+	border: 1px solid #999966;
+	margin-bottom: 20px;
+	padding-bottom: 20px;
+
+
+}
+
+div.menu:after {
+content: "";
+display: block;
+clear: both;
+height: 1px;
+overflow: hidden;
+}
+
+div.menu div.left {
+	width: 220px;
+	float:left;
+	padding-left: 20px;
+}
+div.menu div.middle {
+	width: 220px;
+	float:left;
+	margin-left: 15px;
+}
+div.menu div.right {
+	width: 220px;
+	float:left;
+	margin-left: 15px;
+
+}
+
+div.menu div.l {
+	width: 330px;
+	float: left;
+	padding-left: 20px;
+}
+div.menu div.l dl{
+	width: 320px;
+	clear: both;
+	margin-left: 5px;
+}
+body#menu div.menu div.l dl dt,
+body#english div.menu div.l dl dt,
+#enmenu .r dl dt {
+	color: #CCCCCC;
+	width: 220px;
+	float: left;
+	font-weight: bold;
+	}
+body#menu div.menu div.l dl dd,
+body#english div.menu div.l dl dd,
+#enmenu .r dl dd {
+	color: #CCCCCC;
+	width: 100px;
+	float: right;
+	text-align: right;
+	}
+body#menu div.menu div.l dl dd.price,
+body#english div.menu div.l dl dd.price,
+#enmenu .r dl dd.price {
+	color: #CCCCCC;
+	width: 100px;
+	float: right;
+	text-align: right;
+	margin-bottom: 5px;
+	font-size: 0.9em;
+	}
+body#menu div.menu div.l dl dd.menu,
+body#english div.menu div.l dl dd.menu,
+#enmenu .r dl dd.menu {
+	color: #999999;
+	width: 270px;
+	text-align: left;
+	float:left;
+	margin-bottom: 5px;
+	font-size: 0.8em;
+	}
+div.menu div.r {
+	width: 330px;
+	float:right;
+	padding-right: 20px;
+
+}
+div.menu div.r p.photo{
+	width: 330px;
+	text-align: right;
+	margin-bottom: 20px;
+}
+div.menu div.l p.photo{
+	width: 330px;
+	text-align: right;
+	margin-bottom: 20px;
+}
+div.menu .exp + .photo{
+	margin-top: 20px;
+}
+div#nanzenji {
+	width: 730px;
+	height: 200px;
+	position: relative;
+	background: url(../img/back_nanzenji.jpg) #FF9 0 0 no-repeat;
+	margin-bottom: 20px;
+}
+div#nanzenji .text {
+	position: absolute;
+	top: 60px;
+	left: 275px;
+	width: 430px;
+}
+div#nanzenji .text h2 {
+	background: none;
+	padding: 0;
+	margin: 0;
+	width: 430px;
+	line-height: 1.2em;
+	margin-bottom: 15px;
+}
+
+/*-----------------------------------------------
+settai
+-----------------------------------------------*/
+body#settai h3,body#kanko h3 {
+	width: 220px;
+	font-size: 1em;
+	font-weight: bold;
+	color: #999966;
+	margin-bottom: 10px;
+	margin-top: 10px;
+	border-bottom: 1px  dotted #999966;
+
+	}
+
+
+/*-----------------------------------------------
+access
+-----------------------------------------------*/
+body#access h3 {
+
+	font-size: 1em;
+	font-weight: bold;
+	color: #999933;
+	margin-bottom: 10px;
+	margin-top: 10px;
+
+	}
+
+
+
+body#access div.menu div.l dl dt {
+	color: #CCCCCC;
+	width: 80px;
+	float: left;
+		margin-bottom: 5px;
+	}
+body#access div.menu div.l dl dd {
+	color: #CCCCCC;
+	width: 240px;
+	float: left;
+	text-align: left;
+	margin-bottom: 5px;
+	}
+
+
+
+/*-----------------------------------------------
+sitemap
+-----------------------------------------------*/
+#list--sitemap {
+	color: #999;
+	width: 500px;
+	margin-top: 20px;
+	margin-left: 40px;
+}
+#list--sitemap li {
+	padding-bottom: 5px;
+}
+
+
+/*-----------------------------------------------
+oki_tsuika
+2014.05.20
+-----------------------------------------------*/
+.btn {
+	padding-top: 20px;
+	padding-bottom: 20px;
+}
+.btn a {
+	transition: all .5s ease-in-out;
+}
+.btn a:hover {
+	opacity: .6;
+}
+#gmap-kurashita,
+#gmap-kurashita02 {
+	margin: 0 auto;
+	width: 690px;
+	height: 500px;
+}
+dl.list--eninfo dt {
+	color: #CCCCCC !important;
+	width: 80px !important;
+	float: left;
+	margin-bottom: 5px;
+	font-weight: bold;
+}
+dl.list--eninfo dd {
+	color: #CCCCCC !important;
+	width: 240px !important;
+	float: left;
+	text-align: left !important;
+	margin-bottom: 5px;
+}
+
+/*-----------------------------------------------
+oki_tsuika
+2019.05.10
+-----------------------------------------------*/
+.bnr--party {
+	clear: both;
+	padding-top: 24px;
+	margin-bottom: 12px;
+}
+.txt--party {
+	margin: 12px 16px 24px;
+	text-align: left;
+}
+.txt--party a:hover {
+	text-decoration: none;
+}
+.btn--reserve:not(:first-of-type) {
+	margin-top: 4px;
+}
+.bnr--party a,
+.btn--reserve a {
+	transition: opacity .5s;
+}
+.bnr--party a:hover,
+.btn--reserve a:hover {
+	opacity: .6;
+}
+.fb-page {
+	width: 280px;
+	height: 280px;
+}
+
+/*-----------------------------------------------
+oki_tsuika
+2023.06.02
+-----------------------------------------------*/
+#rules #mainarea ol,
+#rules #mainarea ul {
+	color: #CCCCCC;
+	margin: 0 16px 24px 32px;
+}
+#rules #mainarea p {
+	margin: 0 16px 24px;
+}
+#rules #mainarea h3 {
+	color: #888;
+	font-size: 16px;
+	font-weight: bold;
+	margin: 32px 16px 16px;
+}

@@ -1,0 +1,13 @@
+/* information
+-----------------------------------------------
+	Site Name: 祇園 京料理 くらした
+	URL: http://www.kyoto-manjiro.com/shared/import.css;
+	Date：2009-04;
+	Author: Yuko Yamamura;
+	Comment: 全css読み出し用;
+	Copyright: (C) gion-kurashita.com All Rights Reserved.;
+*/
+
+@import url("common.css");
+@import url("base.css");
+@import url("layout.css");

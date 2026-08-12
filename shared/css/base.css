@@ -1,0 +1,390 @@
+@charset "shift_jis";
+
+/* information
+-----------------------------------------------
+	Site Name: 祇園 京料理 くらした
+	URL: http://www.gion-kurashita.com/shared/base.css;
+	Date：2010-11;
+	Author: Yuko Yamamura;
+	Comment: 基本スタイル用;
+	Copyright: (C) gion-kurashita.com All Rights Reserved.;
+*/
+
+
+
+
+body {
+	background: url(../img/back_body.jpg) #000000 0 0 repeat-x;
+	font: 0.8em/1.4
+		"メイリオ",
+		"Meiryo",
+		"ヒラギノ角ゴ Pro W3",
+		"Hiragino Kaku Gothic Pro",
+		"HiraKakuPro-W3",
+		"ＭＳ Ｐゴシック",
+		"MS PGothic",
+		Osaka,
+		Sans-Serif;
+	text-align: center;
+	background-attachment: fixed;
+
+
+}
+
+div#container {
+	background: url(../img/back_container.jpg) 0 0 repeat-y;
+	width: 1000px;
+	clear: both;
+	margin-left: auto;
+	margin-right: auto;
+
+
+
+}
+
+#container:after {
+content: "";
+display: block;
+clear: both;
+height: 1px;
+overflow: hidden;
+}
+
+/*-----------------------------------------------
+枠
+-----------------------------------------------*/
+
+div#rightarea {
+	width: 770px;
+	height: 100%;
+	float: right;
+
+}
+
+
+
+
+
+/*-----------------------------------------------
+leftarea
+-----------------------------------------------*/
+div#leftarea {
+	width: 230px;
+	height: 100%;
+    background:	background: url(../img/back_side.jpg) 0 0 repeat-y #FFFFFF;
+	float: letf;
+
+	}
+
+
+div#leftarea  div#washi {
+	width: 190px;
+	float: left;
+}
+
+div#leftarea  div#gnavi {
+	clear: both;
+	width: 144px;
+	margin-left: auto;
+	margin-right: auto;
+	}
+
+
+div#leftarea  div#gnavi ul{
+	width: 144px;
+	clear: both;
+	}
+div#leftarea  div#gnavi ul li{
+	float: left;
+	width: 24px;
+	margin: 0;
+	padding: 0;
+	list-style-type: none;
+}
+
+
+div#leftarea  div#lnavi {
+	width: 40px;
+	background: url(../img/back_lnavi.jpg) 0 0 repeat-y #FFFFFF;
+	height: 100%;
+	float:left;
+}
+
+
+
+/*-----------------------------------------------
+header
+-----------------------------------------------*/
+
+div#header {
+	height: 60px;
+	text-align: right;
+	background: url(../img/back_header.jpg) 0 0 no-repeat;
+	clear: both;
+
+}
+
+div#header div#header_inner {
+	width: 770px;
+}
+
+
+div#header div#header_inner h1 {
+	color: #CCCCCC;
+	font-size: 0.5em;
+	padding-right: 20px;
+}
+div#header div#header_inner p.tel {
+	padding-right: 20px;
+	}
+
+
+
+
+
+/*-----------------------------------------------
+keyvisual
+-----------------------------------------------*/
+
+div#keyvisual {
+	width:770px;
+	height: 500px;
+	clear: both;
+	margin-bottom: 20px;
+}
+div.main {
+	width: 770px;
+	height: 350px;
+	margin-bottom: 20px;
+}
+
+
+
+/*-----------------------------------------------
+mainarea
+-----------------------------------------------*/
+
+div#mainarea {
+	width: 770px;
+	clear: both;
+	text-align: left;
+	overflow: hidden;
+	 padding-left: 20px;
+
+}
+
+
+body#menu h2,body#tennai h2,body#settai h2,body#kanko h2,body#access h2,body#sitemap h2, body#concept h2, body#rules h2, body#english h2 {
+	width: 650px;
+	background: url(../img/midashi.gif) 0 0 no-repeat;
+	color:#999966;
+	line-height: 2.5em;
+	font-weight: bold;
+	font-size: 1.2em;
+	margin-bottom:20px;
+	clear: both;
+	border-bottom: #999966 1px dotted;
+	padding-left:40px;
+	margin: 10px;
+
+}
+
+
+
+/*-----------------------------------------------
+footer
+-----------------------------------------------*/
+
+div#footer {
+	clear: both;
+	background: url(../img/back_footer.jpg) 0 0 repeat-x;
+	text-align: right;
+	color: #CCCCCC;
+	height: 120px;
+	width: 770px;
+
+}
+
+div#footer address{
+	padding-right: 20px;
+	padding-top: 20px;
+	clear: both;
+}
+
+
+/*-----------------------------------------------
+footer_navi
+-----------------------------------------------*/
+
+div#footer ul {
+	margin: auto auto 5px 20px;
+	width: 800px;
+	height: 20px;
+	text-align: left;
+	padding-top: 10px;
+}
+
+
+div#footer ul li {
+	text-decoration: none;
+	list-style-type: none;
+	float:left;
+	}
+
+div#footer ul li a {
+	text-decoration: none;
+	float:left;
+	list-style-type: none;
+
+	}
+
+
+
+/*-----------------------------------------------
+moji
+-----------------------------------------------*/
+p a {
+	color:#999966;
+}
+
+li a {
+	color: #999966;
+}
+
+p.exp2 {
+	width: 220px;
+	font-size: 0.9em;
+	color: #999966;
+	margin-bottom: 10px;
+	margin-top: 10px;
+	clear: both;
+	}
+
+p.exp2 a {
+	width: 220px;
+	font-size: 0.9em;
+	color: #999999;
+	margin-bottom: 10px;
+	margin-top: 10px;
+	clear: both;
+
+	}
+
+p.pagetop a {
+	clear: both;
+	color: #999966;
+	float: right;
+	text-decoration: none;
+	height: 40px;
+	padding-right: 40px;
+	margin-top: 5px;
+}
+p.exp {
+	width: 330px;
+	font-size: 0.9em;
+	color: #999966;
+	margin-bottom: 10px;
+	margin-left: 20px;
+	}
+p.exp3 {
+	width: 330px;
+	font-size: 0.9em;
+	color: #999966;
+	text-align: right;
+	}
+p {
+	color: #CCCCCC;
+}
+p.maiko a {
+	width: 150px;
+	padding-left: 20px;
+	margin-bottom: 20px;
+	text-align: left;
+}
+p.maiko {
+	width: 150px;
+	padding-left: 20px;
+	margin-bottom: 20px;
+	text-align: left;
+
+
+
+}
+
+
+/*-----------------------------------------------
+pankuzu
+-----------------------------------------------*/
+
+div#pankuzu ul {
+	margin: 0 auto 5px 20px;
+	width: 400px;
+	height: 20px;
+	text-align: left;
+}
+
+
+div#pankuzu ul li {
+	text-decoration: none;
+	float:left;
+	}
+
+div#pankuzu ul li a {
+	text-decoration: none;
+	float:left;
+	}
+
+/*-----------------------------------------------
+footer_navi
+-----------------------------------------------*/
+
+div#footer ul {
+	margin: 0 auto 5px 20px;
+	width: 800px;
+	height: 20px;
+	text-align: left;
+}
+
+
+div#footer ul li {
+	text-decoration: none;
+	float:left;
+	}
+
+div#footer ul li a {
+	text-decoration: none;
+	float:left;
+	}
+
+
+/*-----------------------------------------------
+oki_tsuika
+2014.05.20
+-----------------------------------------------*/
+#btn--lang {
+	position: absolute;
+	top: 75px;
+	right: 0;
+}
+#btn--lang a {
+	transition: all .5s ease-in-out;
+}
+#btn--lang a:hover {
+	opacity: .6;
+}
+
+/*-----------------------------------------------
+2017.02.07
+-----------------------------------------------*/
+.reserve {
+	margin-top: 10px;
+}
+.bnr--reserve {
+	margin-bottom: 50px;
+}
+.bnr--reserve a {
+	transition: opacity .3s;
+}
+.bnr--reserve a:hover {
+	opacity: .5;
+}

@@ -1,0 +1,134 @@
+@charset "utf-8";
+
+/* ==================================================================
+
+HTML5リセット2014.1（このCSSは通常変更しない）
+
+================================================================== */
+
+/*
+html5doctor.com Reset Stylesheet
+v1.6.1
+Last Updated: 2010-09-17
+Author: Richard Clark - http://richclarkdesign.com
+Twitter: @rich_clark
+*/
+
+/* 要素のフォントサイズやマージン・パディングをリセット */
+html, body, div, span, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+abbr, address, cite, code,
+del, dfn, em, img, ins, kbd, q, samp,
+small, strong, sub, sup, var,
+b, i,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section, summary,
+time, mark, audio, video {
+    margin:0;
+    padding:0;
+    border:0;
+    outline:0;
+    font-size:100%;
+    vertical-align:baseline;
+    background:transparent;
+}
+
+/* 行の高さをフォントサイズと同じに */
+body {
+    line-height:1;
+}
+
+/* 新規追加要素のデフォルトをブロック要素へ */
+article,aside,details,figcaption,figure,
+footer,header,hgroup,menu,nav,section {
+    display:block;
+}
+
+/* nav要素内ulのマーカー（行頭記号）を非表示 */
+nav ul {
+    list-style:none;
+}
+
+/* 引用符を非表示 */
+blockquote, q {
+    quotes:none;
+}
+
+/* blockquote要素、q要素の前後にコンテンツを追加しない */
+blockquote:before, blockquote:after,
+q:before, q:after {
+    content:'';
+    content:none;
+}
+
+/* フォントの縦方向の揃え位置を親要素のベースラインに */
+a {
+    margin:0;
+    padding:0;
+    font-size:100%;
+    vertical-align:baseline;
+    background:transparent;
+}
+
+/* ins要素のデフォルトをセット */
+ins {
+    background-color:#ff9;
+    color:#000;
+    text-decoration:none;
+}
+
+/* mark要素のデフォルトをセット */
+mark {
+    background-color:#ff9;
+    color:#000;
+    font-style:italic;
+    font-weight:bold;
+}
+
+/* テキストに打ち消し線が付くように */
+del {
+    text-decoration: line-through;
+}
+
+/* IEで下線がつくように、マウスオーバー時にヘルプカーソルの表示が出るように */
+abbr[title], dfn[title] {
+    border-bottom:1px dotted;
+    cursor:help;
+}
+
+/* 隣接するセルのボーダーを重ねて表示し、間隔を0に */
+table {
+    border-collapse:collapse;
+    border-spacing:0;
+}
+
+/* 水平罫線のデフォルトである立体的な罫線を非表示 */
+hr {
+    display:block;
+    height:1px;
+    border:0;
+    border-top:1px solid #ccc;
+    margin:1em 0;
+    padding:0;
+}
+
+/* 縦方向の揃え位置を中央揃えに */
+input, select {
+    vertical-align:middle;
+}
+
+/* ここから追加項目 */
+h1, h2, h3, h4, h5, h6 {
+	font-weight: normal;
+}
+img {
+	font-size: 0;
+	line-height: 0;
+    vertical-align: top;
+}
+address {
+	font-style: normal;
+}
