@@ -47,14 +47,14 @@ define('DB_COLLATE', '');
  *
  * @since 2.6.0
  */
-define('AUTH_KEY',         '?q-~W;ejL-G`n!C7LBnb^e.3# J4*VUxqv_aqENC7Yrb]B$KI-oz!F*n&ig9X@)c');
-define('SECURE_AUTH_KEY',  '5yr{N0tl,7HbeWaUT[LMz.4e0?VV(%]2|(r~{rV&(|N[-+KjA#1rP%{;~+<!9XqY');
-define('LOGGED_IN_KEY',    'bxg-v,ATNiaf0T1j<O@UKIk<@nOVMLceR7:YJ1T4M=+uC|)r5w9!ODDyO:Z(q{sK');
-define('NONCE_KEY',        ':bf- {8CpK{xYoryLF/-u2v~TWPw/zDw#`^sC#[Y:EJ;NQ]j!-g6tD@x7?~:XY>g');
-define('AUTH_SALT',        ',#aT@/u X%>(b5XVW>Oe+|4(0+ZRbYfdbE|PN(0[Z*U#+@(=8e#q}|.AOd+[puVj');
-define('SECURE_AUTH_SALT', 'Z/B^dhnOp-6%),}1=cCF+Q@nF+#oL+6qsKK8,9E*9iD2(9laEg>L#5JG~|ZfI|}d');
-define('LOGGED_IN_SALT',   'i2XlZkC+-=[1[G*+=K# =S%h-6J9+Rte+2 #+caehq|K+2!3^s_iAjm)nr5wY/nS');
-define('NONCE_SALT',       '^wkS_s;-9fG>akJjitx[h2Xl~cqT]RL|`m>Jz?j12Z^92EUJ-7pP7*{Gz,lY;/!C');
+define('AUTH_KEY',         '(kFzXH}m3)8oJuFK{e1u?c0b|`Uq$?+^RR!x.h(x8`+{WVyM:|IvrI8M5YU$-!:k');
+define('SECURE_AUTH_KEY',  'F,?hEtVi|To>TILf=lcEmIhlPijbtEZrDNn|A45UMb2xd. CWwnED0`Y{SPXN.pV');
+define('LOGGED_IN_KEY',    'S.J%P0/Iv26t 2V7K_(yDaPU^WXvXu-tUz(JCCg3=Nz(:rfak Rl>(b` L>[<+ZO');
+define('NONCE_KEY',        'f4BJ3!,z#w7sg|e{TG;$`M4KgT]kHj(ID$.;h8t><@CrK3$hI%R,/W]<A4qWyOC;');
+define('AUTH_SALT',        'c4m!Dd^JZ6X/5aes|$J>>|P|-Yb _mph0xJ*Zx2&iKy6eoGrd])+F #_bHQ]moK%');
+define('SECURE_AUTH_SALT', '*YK-cesv|8%G$DnAGoF nDh9R{z9|<^XhW-!(%|Ij}0C^@jR:d@JaqW0J|+X+:Y9');
+define('LOGGED_IN_SALT',   'Liwnt,JCA[RK~,X*3 |@ivqgkbz2wCz`S/tj4=jvuR?,LW+sjVuqi6dHX8)o>aTC');
+define('NONCE_SALT',       'DjBpcFDXUKVbKfPpq2fojP|}n-l1D:%Tv`|NR6`d8GtkD*1I$@aHhf2%(|5q}-Ym');
 
 /**#@-*/
 
@@ -87,8 +87,8 @@ if ( !defined('ABSPATH') )
 /** Sets up WordPress vars and included files. */
 require_once(ABSPATH . 'wp-settings.php');
 
-/** 全ての自動更新を停止させる */
-define( 'AUTOMATIC_UPDATER_DISABLED', true );
+//WP本体のマイナーアップデート自動化
+define('WP_AUTO_UPDATE_CORE', 'minor');
 
 //管理画面からのファイル編集無効化
 //http://shared-blog.kddi-web.com/webinfo/211
